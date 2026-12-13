@@ -1,5 +1,7 @@
 # mc-pi-lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153316.svg)](https://doi.org/10.5281/zenodo.25153316)
+
 Оцінювання числа π методом Монте-Карло: порівняння 2D-областей і тіл обертання в одиничному кубі.
 
 ## Запуск
@@ -49,3 +51,4 @@ python make_figures.py                   # рисунки -> figures/
 
 ## Ліцензія та цитування
 MIT (файл `LICENSE`). Як цитувати: `CITATION.cff`.
+DOI (Zenodo): https://doi.org/10.5281/zenodo.25153316
