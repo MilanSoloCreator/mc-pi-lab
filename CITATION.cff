@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Якщо ви використовуєте цей код, будь ласка, цитуйте його так."
+title: "mc-pi-lab: Monte Carlo estimation of pi (2D models and solids of revolution)"
+type: software
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/MilanSoloCreator/mc-pi-lab"
+authors:
+  - family-names: Ilich
+    given-names: "M. Y."
+  - family-names: Babiichuk
+    given-names: "M. A."
+  - family-names: Nakonechnyi
+    given-names: "V. O."
